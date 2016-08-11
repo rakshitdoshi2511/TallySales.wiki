@@ -1,3 +1,45 @@
 # To do List
-- [ ] Post to Hacker News
-- [ ] Share HN post on Twitter
+- [ ] Home Page - Charts
+    - [X] Create Screen - 70%
+    - [ ] Integrate with Database
+    - [X] Chart - 80%
+- [ ] Opportunities
+    - [X] Create Screen - 40%
+    - [ ] Integrate with Database
+- [ ] Leads
+    - [ ] Create Screen
+    - [ ] Integrate with Database
+- [ ] Accounts
+    - [ ] Create Screen
+    - [ ] Integrate with Database
+- [ ] Contacts
+    - [ ] Create Screen
+    - [ ] Integrate with Database
+- [ ] Campaign
+    - [ ] Create Screen
+    - [ ] Integrate with Database
+- [ ] Tasks
+    - [ ] Create Screen
+    - [ ] Integrate with Database
+- [ ] Notes
+    - [ ] Create Screen
+    - [ ] Integrate with Database
+- [ ] Calendar
+    - [ ] Create Screen
+    - [ ] Integrate with Database
+- [ ] Dashboard
+    - [ ] Create Screen
+    - [ ] Integrate with Database
+- [ ] People
+    - [ ] Create Screen
+    - [ ] Integrate with Database
+- [ ] Cases
+    - [ ] Create Screen
+    - [ ] Integrate with Database
+- [ ] Products
+    - [ ] Create Screen
+    - [ ] Integrate with Database
+
+- [ ] WebServices
+
+
